@@ -1,4 +1,4 @@
-# 簡報遙控器＋講稿 Presentation Remote with Notes
+# SlideCue 簡報講稿遙控 Presentation Remote with Notes
 
 用 Android 手機當簡報遙控器：手機透過藍芽模擬成鍵盤（Bluetooth HID），控制筆電上的 PowerPoint 上一頁／下一頁／開始／結束，同時在手機中間大字顯示每一頁的講稿。
 
